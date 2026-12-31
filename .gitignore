@@ -1,0 +1,14 @@
+target/
+build/
+.env
+.env.*
+!.env.example
+*credentials*.json
+calendar-*.json
+*.pem
+*.key
+*.p12
+*.xlsx
+*.xls
+.DS_Store
+.idea/

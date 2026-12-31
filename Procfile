@@ -1,0 +1,1 @@
+web: java -jar -Dserver.port=$PORT target/quarkus-app/quarkus-run.jar
